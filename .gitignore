@@ -1,0 +1,8 @@
+.env
+token.pickle
+credentials.json
+home.json
+prep_log.json
+pending_leaving.json
+__pycache__/
+*.pyc
